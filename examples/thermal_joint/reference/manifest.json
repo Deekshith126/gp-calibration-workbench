@@ -1,0 +1,77 @@
+{
+  "case": "thermal_joint",
+  "package_version": "0.1.0",
+  "settings": {
+    "grid": 64,
+    "seed": 17,
+    "discrepancy_sd": 0.075,
+    "target_cycles": 100000,
+    "mean": "physics",
+    "prior": "central",
+    "mcmc_draws": 1600
+  },
+  "python": "3.12.16",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "input_sha256": {
+    "sim_train": "69880b175ca60ef02f50618743059845f21c63c8ea71a619d85bf2139a73997d",
+    "sim_test": "ff21085e6c3345cf463517851f793dda8e672ed1a4a98b84e6716ceb90c8fb47",
+    "bench_calibration": "ce0491eccc3b4a6f056808758ec01606848757faf4fc55885e55db8b1058b34a",
+    "bench_validation": "cc0a2e7f26dc9a818e93543221260c429592602aed5b5ebde1ce2223c6c1ea45",
+    "prediction_conditions": "86302bcbc47b4fc0c8d36e899bd7e82ff05d3b90ceb7ef0deee68757ab980ea9"
+  },
+  "input_order": [
+    "swing_c",
+    "ramp_c_min",
+    "pressure_mpa",
+    "thermal_restraint",
+    "pressure_factor"
+  ],
+  "lower_bounds": [
+    60.0,
+    1.0,
+    2.0,
+    0.45,
+    1.2
+  ],
+  "upper_bounds": [
+    180.0,
+    12.0,
+    14.0,
+    0.95,
+    2.7
+  ],
+  "training_runs": 96,
+  "calibration_specimens": 24,
+  "calibration_conditions": 12,
+  "matern_nu": 2.5,
+  "gp_kernel": "4.76**2 * Matern(length_scale=[2.22, 0.917, 1.77, 15.5, 9.89], nu=2.5)",
+  "gp_length_scales_unit_box": {
+    "swing_c": 2.2230805363237165,
+    "ramp_c_min": 0.9166360145468166,
+    "pressure_mpa": 1.76713976708416,
+    "thermal_restraint": 15.486398567295524,
+    "pressure_factor": 9.894273180237489
+  },
+  "gp_residual_standardized_variance": 22.620596690539205,
+  "gp_training_nugget_standardized": 1e-08,
+  "discrepancy_lengths_unit_box": [
+    0.55,
+    0.5,
+    0.5
+  ],
+  "beta_prior_alpha": [
+    2.0,
+    2.0
+  ],
+  "beta_prior_beta": [
+    2.0,
+    2.0
+  ],
+  "design_candidates": 256,
+  "design_seed": 18
+}

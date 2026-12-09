@@ -1,0 +1,73 @@
+{
+  "target_cycles": 100000,
+  "surrogate_validation": {
+    "runs": 32,
+    "trend_rmse_log10": 0.14207944219821067,
+    "gp_rmse_log10": 0.0032233629101495347,
+    "covered_90": 29,
+    "coverage_90": 0.90625
+  },
+  "bench_validation": {
+    "specimens": 20,
+    "unique_conditions": 10,
+    "covered_90": 18,
+    "coverage_90": 0.9,
+    "median_prediction_rmse_log10": 0.10358580963436206,
+    "mean_signed_error_log10": 0.03690646625562588,
+    "largest_median_to_observed_ratio": 1.5041690186009586,
+    "specimen_with_largest_ratio": "V10-1"
+  },
+  "posterior": {
+    "thermal_restraint": {
+      "mean": 0.6746577230428132,
+      "q05": 0.6342330599343712,
+      "median": 0.6744342520078926,
+      "q95": 0.7153877834981809
+    },
+    "pressure_factor": {
+      "mean": 1.8753363329446193,
+      "q05": 1.798421840908782,
+      "median": 1.8748983675944475,
+      "q95": 1.9515126460818937
+    }
+  },
+  "parameter_correlation": -0.5126303136164174,
+  "grid_check": {
+    "coarse_cells_per_axis": 32,
+    "fine_cells_per_axis": 64,
+    "fine_minus_coarse_median": {
+      "thermal_restraint": -9.015063817796598e-05,
+      "pressure_factor": -0.0005657741265312488
+    }
+  },
+  "mcmc": {
+    "warmup_per_chain": 800,
+    "draws_per_chain": 1600,
+    "acceptance_by_chain": [
+      0.299375,
+      0.268125,
+      0.29625,
+      0.281875
+    ],
+    "final_step_fractions": [
+      0.06749321395429854,
+      0.07314016854515693,
+      0.06782042764269412,
+      0.06810807059480109
+    ],
+    "parameters": {
+      "thermal_restraint": {
+        "mean": 0.6735956596682137,
+        "rhat": 1.0024524992148525,
+        "mcse_mean": 0.0009363193060226116,
+        "mean_minus_grid_mean": -0.0010620633745995756
+      },
+      "pressure_factor": {
+        "mean": 1.87564503736309,
+        "rhat": 1.00457755609091,
+        "mcse_mean": 0.001533485342547972,
+        "mean_minus_grid_mean": 0.00030870441847064
+      }
+    }
+  }
+}
